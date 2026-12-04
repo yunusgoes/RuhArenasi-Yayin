@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.5",
+    "build":  5,
+    "tag":  "v0.0.0.5",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.5.zip",
+    "sha256":  "B62190D59A98CED3BC039E8A04EE61AE9A33FA7F7719EAB5A1C853D7B2167ECF",
+    "size_bytes":  46401285,
+    "notes":  "v0.0.0.5: GPU render + BatchedFX, orijinal sprite boyutlari ve hafif tonlama, %65-%150 arayuz olcegi, %70-%140 kamera bakis yuksekligi, Hayatta Kalma yurume animasyonu, Kabus hiz dengesi ve oto-yeniden baslatan opsiyonel oto-guncelleme.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.5.zip",
+    "macos_sha256":  "FAF42491B6233DC2D211F6543F25CE6C45F741065EAAA9A859A7241EEC9A5608",
+    "macos_size_bytes":  70212857
+}
