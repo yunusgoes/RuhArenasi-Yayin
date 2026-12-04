@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.6",
+    "build":  6,
+    "tag":  "v0.0.0.6",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.6.zip",
+    "sha256":  "B1088354305CDEF002B300B9C2FD122831780C6FB7E7D9747194BC8B91A9CC7D",
+    "size_bytes":  44060509,
+    "notes":  "v0.0.0.6: 13 silaha ozel element etkileri (Buz Kuresi donma/yavaslatma, Yildirim Asasi zincir simsek vb.), yuzdelik kanama/zehir (%3/sn) ve yanma (%1.8/sn), 3D modeller kaldirilip 2D piksel-art dusmanlarla yenilendi, Ayarlar\u0027a GPU Hizlandirma eklendi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.6.zip",
+    "macos_sha256":  "88AA0B3155BE692CFA1FDE598FBD7ADF787BC05E33D61BFD72E234A6E8D969B9",
+    "macos_size_bytes":  67870948
+}
