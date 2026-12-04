@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.2",
+    "build":  2,
+    "tag":  "v0.0.0.2",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.2.zip",
+    "sha256":  "57436F0176078C29BBD04CF1D1F15BA7A3FE89E455BF3A6D9E91E10DD45C2514",
+    "size_bytes":  41652208,
+    "notes":  "v0.0.0.2: Native macOS Universal (.app), Megabonk kartlari \u0026 animasyonlu ikonlar, 44.1 kHz ses, el kilitli silahlar, patlayan dusman/varil % hasar \u0026 Zindan HUD onarimi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.2.zip",
+    "macos_sha256":  "39FB555A9B5FECF5AF8EEF3A84AA02A2E7CFC3D9A879A0A0094F0B782AD89122",
+    "macos_size_bytes":  65463501
+}
