@@ -1,0 +1,10 @@
+﻿{
+    "version":  "0.0.0.1",
+    "build":  1,
+    "tag":  "v0.0.0.1",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.1.zip",
+    "sha256":  "7310CDC6148C99380640EA357AC7BACC5B328F92158A2E7135810C207EA08AC6",
+    "size_bytes":  41613736,
+    "notes":  "v0.0.0.1 ilk yayin: Online CMD\u0027siz guncelleme + Downgrade, canli stat onizleme, Boyut olcekleme, tavansiz tehdit, FPS optimizasyonu ve 4x2 animasyonlar + yay germe."
+}
