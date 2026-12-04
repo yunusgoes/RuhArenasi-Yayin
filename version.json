@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.4",
+    "build":  4,
+    "tag":  "v0.0.0.4",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.4.zip",
+    "sha256":  "BDF39D5EC9E4B38F9F762A79491BAAC2E733288C8E7131A8A2D1C2510BD6A321",
+    "size_bytes":  42288946,
+    "notes":  "v0.0.0.4: Koyu-fantezi Pixel-Art + FPS optimizasyonu, anlamli esya isimleri ve 6 kademe nadirlik dengesi, 8 oyun modu x silah sinifi zorluk matrisi, 13 silah x 7 karakter gercekci animasyonlar, FastRoll/MidRoll/FatRoll 360 derece Souls takla, arayuz duzeltmeleri ve F9 Hata Bildir + Bug Hunter rozeti.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.4.zip",
+    "macos_sha256":  "71CC6844A092848872601F59680A9C653AEFC8F14FC1455E049E1BA8750D0257",
+    "macos_size_bytes":  66102376
+}
