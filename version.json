@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.3",
+    "build":  3,
+    "tag":  "v0.0.0.3",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.3.zip",
+    "sha256":  "E86BB3E2B0F3A6DE220DEC4B21DB874DA5A2ADDE366FA75F9D83E076A8814AB8",
+    "size_bytes":  46365488,
+    "notes":  "v0.0.0.3: Gercek CC0 ses motoru (patlama susturuldu), 3x dusman cesitliligi (51+ dusman), ozel kalici Demirci + sinif kilitli silahlar, DamageBalance %, VS silah \u0026 8 evrim, dinamik HUD, sag analog scroll, Zindan siper/5 tema, olcekli takla \u0026 Online Izleyici.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.3.zip",
+    "macos_sha256":  "60804C718F38FB71A47B5C251CBEE7A8F48A580F269692381EE250383D1ED26F",
+    "macos_size_bytes":  70177404
+}
