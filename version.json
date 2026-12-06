@@ -1,0 +1,13 @@
+﻿{
+    "version":  "0.0.0.7",
+    "build":  7,
+    "tag":  "v0.0.0.7",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.0.7.zip",
+    "sha256":  "8D80220606B54451755AB2192828192CB9823990315505502D34D29819A60B30",
+    "size_bytes":  45078186,
+    "notes":  "v0.0.0.7: Ozel Mix arayuz + Cinzel yazi tipi, 8. sinif Cift Silah Ustasi ve her sinifa 3 ozgun silah (21 silah), 6 oto-silah Evrimi, Kalinti Merge + Mini Slot HUD, 10 Run Tasi, Gunluk Seri + Rekor Tablosu, Mukemmel Takla, Boss Denge + Agir Ok, Tekrarsiz Zemin, 187 FPS optimizasyonlari, mod basina ayri kayit ve ekonomi dengesi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.0.7.zip",
+    "macos_sha256":  "F6E532C2B6E36A36401712D173F77657E0248602BCA1F1171CA1CBBF078FE0FB",
+    "macos_size_bytes":  68891730
+}
