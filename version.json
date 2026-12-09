@@ -1,0 +1,10 @@
+﻿{
+    "version":  "0.0.1",
+    "build":  10,
+    "tag":  "v0.0.1",
+    "channel":  "stable",
+    "zip":  "RuhArenasi_PC_0.0.1.zip",
+    "sha256":  "83521D3DE2FCD72AC4D112A9E7421CC724BCD843EEE4E5E58B4F507E6DE73FE7",
+    "size_bytes":  45335456,
+    "notes":  "v0.0.1: Dusman ozellikleri (kanama/yanma/zehir/usutme), tam sarjli agir saldiri odulu, Goksel Bumerang evrimi, gec-oyun baskisi, yeni ses efektleri, mobil yonlu takla, FPS korumasi, Yoldas gelisimi ve hata duzeltmeleri. Megabonk RNG, slot makinesi sandik, 8 sinif/16 kostum ve Souls Yoldaslar ilk kez yayinda."
+}
