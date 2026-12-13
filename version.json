@@ -1,10 +1,13 @@
 ﻿{
-    "version":  "0.0.1",
-    "build":  10,
-    "tag":  "v0.0.1",
+    "version":  "0.0.2",
+    "build":  11,
+    "tag":  "v0.0.2",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.1.zip",
-    "sha256":  "83521D3DE2FCD72AC4D112A9E7421CC724BCD843EEE4E5E58B4F507E6DE73FE7",
-    "size_bytes":  45335456,
-    "notes":  "v0.0.1: Dusman ozellikleri (kanama/yanma/zehir/usutme), tam sarjli agir saldiri odulu, Goksel Bumerang evrimi, gec-oyun baskisi, yeni ses efektleri, mobil yonlu takla, FPS korumasi, Yoldas gelisimi ve hata duzeltmeleri. Megabonk RNG, slot makinesi sandik, 8 sinif/16 kostum ve Souls Yoldaslar ilk kez yayinda."
+    "zip":  "RuhArenasi_PC_0.0.2.zip",
+    "sha256":  "9BE6DAA9888AD09C3734CBC831E098E0D32B8A24D6A866115ED7845C53F61E67",
+    "size_bytes":  67934165,
+    "notes":  "v0.0.2: Sefer modu ve yuvali canta, 40 yeni dusman cizimi, 8 yeni kostum, 9 yeni dunya, 21 evrim ve 15 silah birlesmesi, secilebilir ana menuler, moda ozel ogreticiler, altin dengesi ve hata duzeltmeleri.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.2.zip",
+    "macos_sha256":  "CD0479E5632229C8431A1CC0B0E117DB1A606CC04E31E480D74583DDDD3D6683",
+    "macos_size_bytes":  91739717
 }
