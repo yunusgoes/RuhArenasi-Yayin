@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.4",
-    "build":  13,
-    "tag":  "v0.0.4",
+    "version":  "0.0.5",
+    "build":  14,
+    "tag":  "v0.0.5",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.4.zip",
-    "sha256":  "C5E222A34C3B178A3B455310AA3F09465282133F1D9AED84F5E1C623E63B7096",
-    "size_bytes":  139132202,
-    "notes":  "v0.0.4: 6 yeni ozgun boss cizimi (Kor Devi, Buzul Lordu, Firtina Hukumdari, Bataklik Yilani, Curuk Okyanus, Kizil Kasap), zengin 8x5 animasyon motoru, Zindan harita ve dekor yenilemesi, ekstra slotsuz 7 element esyasi, yerde element birikmesinin kaldirilmasi ve derin oynanis analizi.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.4.zip",
-    "macos_sha256":  "BF3BF47A385C8FAEB39DE5CC6D8FAF086683ECD664C7BABFD26F4316CD615A2E",
-    "macos_size_bytes":  162914840
+    "zip":  "RuhArenasi_PC_0.0.5.zip",
+    "sha256":  "9EDB44C6F07D37EB4051137629A763C3209BF3BCC9E3AFB65C12D12A96D00A59",
+    "size_bytes":  139138182,
+    "notes":  "v0.0.5: Oyuncu hata bildirimlerindeki 8 kritik sorun duzeltildi (Boss kapisi cokmesi, Element Sunagi donmasi, hata bildirimi acikken ESC/sag tik cakismasi, engel arkasi dusman yapay zekasi, zehir varili hasari, kisa esya bildirimi, Boss takla korumasi) ve Sefer canta/heybe siniri artirilip Tuccar\u0027dan altinla genisletme eklendi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.5.zip",
+    "macos_sha256":  "517174E2997F54063DD12DB11B51893C1173B4421F043667475C2FADF4009EFF",
+    "macos_size_bytes":  162921938
 }
