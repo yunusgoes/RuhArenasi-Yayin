@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.2",
-    "build":  11,
-    "tag":  "v0.0.2",
+    "version":  "0.0.3",
+    "build":  12,
+    "tag":  "v0.0.3",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.2.zip",
-    "sha256":  "9BE6DAA9888AD09C3734CBC831E098E0D32B8A24D6A866115ED7845C53F61E67",
-    "size_bytes":  67934165,
-    "notes":  "v0.0.2: Sefer modu ve yuvali canta, 40 yeni dusman cizimi, 8 yeni kostum, 9 yeni dunya, 21 evrim ve 15 silah birlesmesi, secilebilir ana menuler, moda ozel ogreticiler, altin dengesi ve hata duzeltmeleri.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.2.zip",
-    "macos_sha256":  "CD0479E5632229C8431A1CC0B0E117DB1A606CC04E31E480D74583DDDD3D6683",
-    "macos_size_bytes":  91739717
+    "zip":  "RuhArenasi_PC_0.0.3.zip",
+    "sha256":  "62A069DBD9481D13B86232A57EA3CC900BD0B4BFABCF1844062BC5EFB9DD45DD",
+    "size_bytes":  137852937,
+    "notes":  "v0.0.3: 14 element sistemi (hasar paylari, 14 durum, zeminler, 16 tepkime, 14 buyu ve runler), 21 silah kombo agaci, Hayalet Surusu ve Portal Kapi, Kirilabilir Yapilar (3 sinif), 14 Element Bossu / varyantlar / Ansiklopedi ve Buyu HUD\u0027u.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.3.zip",
+    "macos_sha256":  "418ED2FF37BCE4C705A4A3D922AC6CDEB0219D2B3BDE3E1C460BCE38DB9F3332",
+    "macos_size_bytes":  161638309
 }
