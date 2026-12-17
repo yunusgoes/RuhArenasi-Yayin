@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.3",
-    "build":  12,
-    "tag":  "v0.0.3",
+    "version":  "0.0.4",
+    "build":  13,
+    "tag":  "v0.0.4",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.3.zip",
-    "sha256":  "62A069DBD9481D13B86232A57EA3CC900BD0B4BFABCF1844062BC5EFB9DD45DD",
-    "size_bytes":  137852937,
-    "notes":  "v0.0.3: 14 element sistemi (hasar paylari, 14 durum, zeminler, 16 tepkime, 14 buyu ve runler), 21 silah kombo agaci, Hayalet Surusu ve Portal Kapi, Kirilabilir Yapilar (3 sinif), 14 Element Bossu / varyantlar / Ansiklopedi ve Buyu HUD\u0027u.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.3.zip",
-    "macos_sha256":  "418ED2FF37BCE4C705A4A3D922AC6CDEB0219D2B3BDE3E1C460BCE38DB9F3332",
-    "macos_size_bytes":  161638309
+    "zip":  "RuhArenasi_PC_0.0.4.zip",
+    "sha256":  "C5E222A34C3B178A3B455310AA3F09465282133F1D9AED84F5E1C623E63B7096",
+    "size_bytes":  139132202,
+    "notes":  "v0.0.4: 6 yeni ozgun boss cizimi (Kor Devi, Buzul Lordu, Firtina Hukumdari, Bataklik Yilani, Curuk Okyanus, Kizil Kasap), zengin 8x5 animasyon motoru, Zindan harita ve dekor yenilemesi, ekstra slotsuz 7 element esyasi, yerde element birikmesinin kaldirilmasi ve derin oynanis analizi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.4.zip",
+    "macos_sha256":  "BF3BF47A385C8FAEB39DE5CC6D8FAF086683ECD664C7BABFD26F4316CD615A2E",
+    "macos_size_bytes":  162914840
 }
