@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.5",
-    "build":  14,
-    "tag":  "v0.0.5",
+    "version":  "0.0.6",
+    "build":  15,
+    "tag":  "v0.0.6",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.5.zip",
-    "sha256":  "9EDB44C6F07D37EB4051137629A763C3209BF3BCC9E3AFB65C12D12A96D00A59",
-    "size_bytes":  139138182,
-    "notes":  "v0.0.5: Oyuncu hata bildirimlerindeki 8 kritik sorun duzeltildi (Boss kapisi cokmesi, Element Sunagi donmasi, hata bildirimi acikken ESC/sag tik cakismasi, engel arkasi dusman yapay zekasi, zehir varili hasari, kisa esya bildirimi, Boss takla korumasi) ve Sefer canta/heybe siniri artirilip Tuccar\u0027dan altinla genisletme eklendi.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.5.zip",
-    "macos_sha256":  "517174E2997F54063DD12DB11B51893C1173B4421F043667475C2FADF4009EFF",
-    "macos_size_bytes":  162921938
+    "zip":  "RuhArenasi_PC_0.0.6.zip",
+    "sha256":  "9D770BFCEFA8D0ADFFDB5D6F8E89207903F8814686FA07C1164D04108AE1D731",
+    "size_bytes":  80951731,
+    "notes":  "v0.0.6: Kor Devi zengin 8x5 (40 kare) animasyonu, 5 yeni ozgun boss cizimi (13/14 boss tamam), duvar/sutun yikilma animasyonlari, Hayatta Kalma ileri kronometre + portal gecisine kadar suren Hayalet Surusu, boss olum miknatisi, boss uzaklasma duzeltmesi, sabit harita objelerinde 0-redraw optimizasyonu ve ~2 kat kuculen kurulum paketi.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.6.zip",
+    "macos_sha256":  "611F0E4C563D1C2496E5F3912221A7DACC354F28C15111D74F5DA8D9298F1194",
+    "macos_size_bytes":  104756571
 }
