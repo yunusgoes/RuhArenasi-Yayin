@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.6",
-    "build":  15,
-    "tag":  "v0.0.6",
+    "version":  "0.0.7",
+    "build":  16,
+    "tag":  "v0.0.7",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.6.zip",
-    "sha256":  "9D770BFCEFA8D0ADFFDB5D6F8E89207903F8814686FA07C1164D04108AE1D731",
-    "size_bytes":  80951731,
-    "notes":  "v0.0.6: Kor Devi zengin 8x5 (40 kare) animasyonu, 5 yeni ozgun boss cizimi (13/14 boss tamam), duvar/sutun yikilma animasyonlari, Hayatta Kalma ileri kronometre + portal gecisine kadar suren Hayalet Surusu, boss olum miknatisi, boss uzaklasma duzeltmesi, sabit harita objelerinde 0-redraw optimizasyonu ve ~2 kat kuculen kurulum paketi.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.6.zip",
-    "macos_sha256":  "611F0E4C563D1C2496E5F3912221A7DACC354F28C15111D74F5DA8D9298F1194",
-    "macos_size_bytes":  104756571
+    "zip":  "RuhArenasi_PC_0.0.7.zip",
+    "sha256":  "D8814EC3BE84035FC0277795A12336941328A4C872FB6DAFC73FA86AB79DA1CE",
+    "size_bytes":  81737703,
+    "notes":  "v0.0.7: Gunes Yargici 8x5 (14/14 boss ozgun cizimli), Kor Devi ozel yetenek satiri duzeltmesi, Intikam Cani ve Denge Kirma \u0026 Bitirici Infaz mekanikleri, bot testinde yakalanan 2 hata duzeltmesi ve 5 oyuncu geri bildirimi duzeltmesi (Sefer pot siniri, fazla Ruh Ozu odulu, ikmal birlesme bildirimi, Arena bos yenileme engeli, Zindan boss sandigi korumas).",
+    "macos_zip":  "RuhArenasi_macOS_0.0.7.zip",
+    "macos_sha256":  "32ECAAE65DF5F9FED25FCBD2D065AB9B2E5BCA3FD905E4C1CE5DFDFBBBAF5CE9",
+    "macos_size_bytes":  105542275
 }
