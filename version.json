@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.7",
-    "build":  16,
-    "tag":  "v0.0.7",
+    "version":  "0.0.8",
+    "build":  17,
+    "tag":  "v0.0.8",
     "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.7.zip",
-    "sha256":  "D8814EC3BE84035FC0277795A12336941328A4C872FB6DAFC73FA86AB79DA1CE",
-    "size_bytes":  81737703,
-    "notes":  "v0.0.7: Gunes Yargici 8x5 (14/14 boss ozgun cizimli), Kor Devi ozel yetenek satiri duzeltmesi, Intikam Cani ve Denge Kirma \u0026 Bitirici Infaz mekanikleri, bot testinde yakalanan 2 hata duzeltmesi ve 5 oyuncu geri bildirimi duzeltmesi (Sefer pot siniri, fazla Ruh Ozu odulu, ikmal birlesme bildirimi, Arena bos yenileme engeli, Zindan boss sandigi korumas).",
-    "macos_zip":  "RuhArenasi_macOS_0.0.7.zip",
-    "macos_sha256":  "32ECAAE65DF5F9FED25FCBD2D065AB9B2E5BCA3FD905E4C1CE5DFDFBBBAF5CE9",
-    "macos_size_bytes":  105542275
+    "zip":  "RuhArenasi_PC_0.0.8.zip",
+    "sha256":  "AFFD450238B01F927C59ED19C87B14CDBDAF60807BF6432B6786F968AA6791DC",
+    "size_bytes":  91957984,
+    "notes":  "v0.0.8: 16 dil destegi (RTL Arapca/Urduca + alt-kumelenmis OFL Noto fontlar + 4x4 Dil Secici), 4 yeni boss 8x5 animasyonu (Buzul Lordu, Curuk Okyanus, Bataklik Yilani, Gardiyan), 245 dugumlu yeni Sunak x5, 7 okullu Element Kilidi, ruh dengesi ve geri bildirim duzeltmeleri.",
+    "macos_zip":  "RuhArenasi_macOS_0.0.8.zip",
+    "macos_sha256":  "B6C4D737089DE6F9F833AC7738101A385BC1F3778D966415E76D8C86E84293BF",
+    "macos_size_bytes":  115836622
 }
