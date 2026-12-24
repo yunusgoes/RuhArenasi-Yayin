@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "0.0.8",
-    "build":  17,
-    "tag":  "v0.0.8",
-    "channel":  "stable",
-    "zip":  "RuhArenasi_PC_0.0.8.zip",
-    "sha256":  "AFFD450238B01F927C59ED19C87B14CDBDAF60807BF6432B6786F968AA6791DC",
-    "size_bytes":  91957984,
-    "notes":  "v0.0.8: 16 dil destegi (RTL Arapca/Urduca + alt-kumelenmis OFL Noto fontlar + 4x4 Dil Secici), 4 yeni boss 8x5 animasyonu (Buzul Lordu, Curuk Okyanus, Bataklik Yilani, Gardiyan), 245 dugumlu yeni Sunak x5, 7 okullu Element Kilidi, ruh dengesi ve geri bildirim duzeltmeleri.",
-    "macos_zip":  "RuhArenasi_macOS_0.0.8.zip",
-    "macos_sha256":  "B6C4D737089DE6F9F833AC7738101A385BC1F3778D966415E76D8C86E84293BF",
-    "macos_size_bytes":  115836622
+    "version": "0.0.10",
+    "build": 19,
+    "tag": "v0.0.10",
+    "channel": "stable",
+    "zip": "RuhArenasi_PC_0.0.10.zip",
+    "sha256": "13CA63B97EA2027C6A43AEFAB125D1AE3D8EABFCFACC92144DE9F3A17F0AAC40",
+    "size_bytes": 108948857,
+    "notes": "v0.0.10: Yeni Arena denemesi. Sekiz yone donen kahraman ve dusmanlar, 3D dunya, yeni buyuler ve Ruh Atlasi.",
+    "macos_zip": "RuhArenasi_macOS_0.0.10.zip",
+    "macos_sha256": "DD1222D1071CCB956B5D19F11C6CC44C2709A2C83B5F771386E30EDD4BBD6A46",
+    "macos_size_bytes": 132869335
 }
