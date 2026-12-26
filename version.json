@@ -1,13 +1,13 @@
 ﻿{
-    "version": "0.0.10",
-    "build": 19,
-    "tag": "v0.0.10",
+    "version": "0.0.11",
+    "build": 20,
+    "tag": "v0.0.11",
     "channel": "stable",
-    "zip": "RuhArenasi_PC_0.0.10.zip",
-    "sha256": "13CA63B97EA2027C6A43AEFAB125D1AE3D8EABFCFACC92144DE9F3A17F0AAC40",
-    "size_bytes": 108948857,
-    "notes": "v0.0.10: Yeni Arena denemesi. Sekiz yone donen kahraman ve dusmanlar, 3D dunya, yeni buyuler ve Ruh Atlasi.",
-    "macos_zip": "RuhArenasi_macOS_0.0.10.zip",
-    "macos_sha256": "DD1222D1071CCB956B5D19F11C6CC44C2709A2C83B5F771386E30EDD4BBD6A46",
-    "macos_size_bytes": 132869335
+    "zip": "RuhArenasi_PC_0.0.11.zip",
+    "sha256": "0B983FD7E8B43058D477D81E20CBDA3F2B8F193BB388DE2A372FA635BACD7DFC",
+    "size_bytes": 108937033,
+    "notes": "v0.0.11: Donma ve kayit duzeltmeleri. Donmalar giderildi. Kayitlarin guvende. Islemeyen saldirilar, tepkimeler ve kartlar onarildi. Suikastci'nin hancer yelpazesi artik zehirliyor, Paladin'in cekici sersemletiyor. 15 dilde bozuk ve yanlis yazilar duzeltildi.",
+    "macos_zip": "RuhArenasi_macOS_0.0.11.zip",
+    "macos_sha256": "C25F88EA29EFA7B61B004718E8DCAE7042656A304D261B989F8C4662BB823172",
+    "macos_size_bytes": 132855763
 }
