@@ -1,13 +1,13 @@
 ﻿{
-    "version": "0.0.11",
-    "build": 20,
-    "tag": "v0.0.11",
+    "version": "0.0.12",
+    "build": 21,
+    "tag": "v0.0.12",
     "channel": "stable",
-    "zip": "RuhArenasi_PC_0.0.11.zip",
-    "sha256": "0B983FD7E8B43058D477D81E20CBDA3F2B8F193BB388DE2A372FA635BACD7DFC",
-    "size_bytes": 108937033,
-    "notes": "v0.0.11: Donma ve kayit duzeltmeleri. Donmalar giderildi. Kayitlarin guvende. Islemeyen saldirilar, tepkimeler ve kartlar onarildi. Suikastci'nin hancer yelpazesi artik zehirliyor, Paladin'in cekici sersemletiyor. 15 dilde bozuk ve yanlis yazilar duzeltildi.",
-    "macos_zip": "RuhArenasi_macOS_0.0.11.zip",
-    "macos_sha256": "C25F88EA29EFA7B61B004718E8DCAE7042656A304D261B989F8C4662BB823172",
-    "macos_size_bytes": 132855763
+    "zip": "RuhArenasi_PC_0.0.12.zip",
+    "sha256": "1AB311823504C2534A754FF575EFB54544CFDD8EFDC942F58CC26DFFB8E659B8",
+    "size_bytes": 115452435,
+    "notes": "v0.0.12: Yeni dovus ve tek tas gosterge. Butun modlar 3D dunyada. Vuruslar hissediliyor. Can, takla hakki ve yetenekler ekranin altindaki tek tas gostergede toplandi. Yeni Arena buyudu. Boss'lar yenilendi. Arena'ya yol ayrimi, Hayatta Kalma'ya baslangic armagani ve yeni dusman cesitleri geldi. Yarim kalan Yeni Arena ve Sefer kosusu kaldigi yerden suruyor. Ansiklopedi, dukkan, secim kartlari ve Sunak bastan duzenlendi.",
+    "macos_zip": "RuhArenasi_macOS_0.0.12.zip",
+    "macos_sha256": "F0A55C3C9B55324663D3E9F5FFDF26B74B458C75B2886EE8CD76DF48719E658A",
+    "macos_size_bytes": 139397892
 }
